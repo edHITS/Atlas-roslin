@@ -1,0 +1,89 @@
+{
+
+"version": 2,
+
+"plants": [
+
+{
+
+"id": "gh_peony",
+
+"name": "Piwonia różowa",
+
+"spriteType": "peony",
+
+"flowerColor": "#F48FB1",
+
+"leafColor": "#2E6B34",
+
+"heightScale": 1.15
+
+},
+
+{
+
+"id": "gh_hydrangea",
+
+"name": "Hortensja biała",
+
+"spriteType": "hydrangea",
+
+"flowerColor": "#F7F9FC",
+
+"leafColor": "#3A7D3B",
+
+"heightScale": 1.2
+
+},
+
+{
+
+"id": "gh_sunflower",
+
+"name": "Słonecznik",
+
+"spriteType": "sunflower",
+
+"flowerColor": "#FFC107",
+
+"leafColor": "#438A3E",
+
+"heightScale": 1.45
+
+},
+
+{
+
+"id": "gh_thuja",
+
+"name": "Tuja / Igłak",
+
+"spriteType": "conifer",
+
+"flowerColor": "#3B7A3E",
+
+"leafColor": "#255429",
+
+"heightScale": 1.5
+
+},
+
+{
+
+"id": "gh_fern",
+
+"name": "Paproć ogrodowa",
+
+"spriteType": "fern",
+
+"flowerColor": "#4CAF50",
+
+"leafColor": "#2E7D32",
+
+"heightScale": 0.9
+
+}
+
+]
+
+}
